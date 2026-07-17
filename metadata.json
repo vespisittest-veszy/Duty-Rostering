@@ -1,0 +1,6 @@
+{
+  "name": "ระบบจัดตารางเวรห้องบัตร (Registration Duty Roster)",
+  "description": "โปรแกรมจัดตารางเวรรายเดือนแบบหมุนวนชื่ออัตโนมัติ สำหรับเจ้าหน้าที่ห้องบัตร เกลี่ยภาระงานสมดุลเท่าเทียม และดึงรายงานผ่าน Excel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
